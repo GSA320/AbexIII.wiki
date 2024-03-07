@@ -19,9 +19,8 @@
 # Equipe (engenheiro e desenvolvedores):	
 Igor Zanatta Palliga, Murylo Augusto Teixeira, Diogo Felipe Alves Brugnerotto, Gabriel Bregalda, Gustavo Alves.
 
-
-Local e data: 
-Chapeco, 19.10.2023 
+ 
+Chapecó/SC - 19.10.2023 
 </tbody> 
 
 <footer>
