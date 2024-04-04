@@ -17,7 +17,7 @@
 
 # Titulo: "Projeto Copiloto"
 # Equipe (engenheiro e desenvolvedores):	
-Murylo Augusto Teixeira, Diogo Felipe Alves Brugnerotto, Gustavo Alves, Marco, Erick.
+Murylo Augusto Teixeira, Diogo Felipe Alves Brugnerotto, Gustavo S. Alves, Marco Stanick, Erick Knoblauch.
 
  
 Chapecó/SC - 19.10.2023 
