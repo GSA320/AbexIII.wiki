@@ -86,8 +86,11 @@ Cria um relatório específico que o cliente requisita (relatório de dado de ro
 Incluir meios de pagamento alternativos para as corridas do cliente. (pix, crédito, débito e bancos digitais)
 ### 2.1.8 Parcelamento e flexibilidade de pagamento.
 Semelhante ao sub tópico anterior, é um requisito que visa mais opções de pagamento para as corridas.
-### 2.1.9 Opção de rota alternativa
+### 2.1.9 Opção de Áreas
+## 2.1.9.1 Área de perigo
 É uma função que visa mostrar possíveis rotas alternativas, para a segurança tanto do motorista quanto do passageiro.
+## 2.1.9.1 Área de lucro
+Armazena o histórico das regiões que o motorista mais teve lucro em um determinado período.
 ### 2.1.10 Talkchat de IA  por voz
 É uma implementação que visa uma IA que compreende voz, para o cliente utilizar as funções do aplicativo sem precisar usar as mãos e fazer pausas durante o trajeto.
 
