@@ -17,15 +17,15 @@
 
 # Titulo: "Projeto Copiloto"
 # Equipe (engenheiro e desenvolvedores):	
-Murylo Augusto Teixeira, Diogo Felipe Alves Brugnerotto, Gustavo S. Alves, Marco Stanick, Erick Knoblauch.
+Murylo Augusto Teixeira, Diogo Felipe Alves Brugnerotto, Gustavo S. Alves, Marco Stanick, Erik Knoblauch Rickwardt.
 
  
-Chapecó/SC - 19.10.2023 
+Chapecó/SC - 14.04.2024 
 </tbody> 
 
 <footer>
 <p>Introdução
-Projeto de software ABEXII
+Projeto de software para a disciplina de ABEX III
 </p>
 </footer>
 
@@ -33,9 +33,9 @@ Projeto de software ABEXII
 
 # 1.1 Resumo do Projeto: 
 ### 1.1.1 Descrição textual
-O Projeto Copiloto é uma aplicativo para celulares que tem como objetivo auxiliar motoristas de aplicativo, com funções para ajudar o motorista em sua rotina.
-### 1.1.2 Características gerais do "Projeto Copiloto"
-O projeto copiloto visa reunir várias funções que, anteriormente o usuário necessitária ter vários aplicativos diferentes para alcançar o mesmo resultado, em um só aplicativo, otimizando manuseio dessas funções para o usuário.
+O Projeto Peregrino é uma aplicativo para celulares que tem como objetivo auxiliar motoristas de aplicativo, com funções para ajudar o motorista em sua rotina.
+### 1.1.2 Características gerais do projeto "Peregrino"
+O projeto Peregrino visa reunir várias funções, relatórios e ferramentas para os motoristas de aplicativos, visando facilitação no cotidiano do profissional.
 
 # 1.2 Plataforma de desenvolvimento
 O Projeto será desenvolvido em Java, usando programação Orientada em objetos.
@@ -52,36 +52,38 @@ O aplicativo será disponível em Qualquer dispositivo Android com o sistema ope
 Nota: Os requerimentos de hardware podem mudar conforme o desenvolvimento do projeto.
 
 # 1.4 Definições e siglas (quaisquer siglas utilizadas no domínio, do vocabulário do usuário)
-Nenhuma sigla exclusiva do aplicativo atualmente.
+CARTEIRA:
+ - A carteira do usuário do motorista é todo o extrato financeiro final em base de todas as 
 
 # 1.5 Perspectiva do produto
 ### 1.5.1 Modos de operação (Meios de acesso ao sistema/Arquitetura do sistema)
-Front-end Móvel: O aplicativo estará exclusivamente disponível para dispositivos móveis, uma vez que, no contexto de um veículo, o smartphone representa a única opção viável.
+Front-end Móvel: O aplicativo estará exclusivamente disponível para dispositivos móveis, uma vez que, no contexto de um veículo, o smartphone representa uma opção mais viavel, já que o motorista vai poder usar como sobresição ou já vai estar usando outro aplicativo.
 
 O design da interface deve ser intuitivo e de fácil utilização, uma vez que a essência do projeto reside em simplificar a rotina do usuário.
-
-
+Isto se torna mais fundamental devido a analise de criticas realizadas pelo SR. Marco Stanick, como explanado nas analises e feedback coletado, quando o usuário não consegue encontrar uma função nas telas iniciais ou precisa procurar pela mesma, acaba perdendo o interesse na aplicação.
 
 # 1.6 Restrições (Lei Geral de proteção de dados, etc...)
-O aplicativo necessita de permissão do usuário para acessar a localização, o microfone, chamadas e a sobreposição de tela.
-
-
+O aplicativo necessita de permissão do usuário para acessar localização, microfone, chamadas e sobreposição de tela.
 
 # 2. Requisitos funcionais
-Aqui é onde serão listados em texto todos os requisitos funcionais.
 
 ### 2.1 Calculo da viabilidade
 Um calculo que aplica a fórmula (pegar a distancia do motorista até o passageiro juntamente com o gasto médio do veículo) em cima da localização + destino(com sobreposição de tela) + gasto do veiculo(API ou banco de dados)
 
 ### 2.2 Ajuda em emergência
 É uma função que irá ajude o cliente caso algum acidente ocorra, se o carro apresentar alguma falha no meio do trajeto, o cliente pode buscar nessa função pela mecânica mais próxima, por exemplo.
+
 ### 2.3 Geração de relatório
 Cria um relatório específico que o cliente requisita (relatório de dado de rota, tempo de corrida...)
+
 ### 2.4 Opção de Áreas
+
 #### 2.4.1 Área de perigo
 É uma função que visa mostrar possíveis rotas alternativas, para a segurança tanto do motorista quanto do passageiro.
+
 #### 2.4.2 Área de lucro
 Armazena o histórico das regiões que o motorista mais teve lucro em um determinado período.
+
 ### 2.5 Talkchat de IA  por voz
 É uma implementação que visa uma IA que compreende voz, para o cliente utilizar as funções do aplicativo sem precisar usar as mãos e fazer pausas durante o trajeto.
 
@@ -90,36 +92,40 @@ Aqui serão listados em texto todos os requisitos não funcionais.
 
 ### 3.1 Desenvolvido em JAVA
 O aplicativo deve ser desenvolvido em Java pela eficiência e alta compatibilidade da linguagem.
+
 ### 3.2 Programação OO (Orientada a objetos
 A POO deve ser usada para o melhor compreendimento do código, pois o desenvolvedor precisa estruturar seu código de forma que cada elemento possua seus atributos e responsabilidades.
+
 ### 3.3 Banco de dados servidor postgreSQL
 é uma ótima opção para aplicações que exigem escalabilidade e um alto nível de disponibilidade que necessitam processa um conjunto de dados muito rapidamente.
+
 ### 3.4 Desenvolvimento IDE AndroidStudio
 Foi o IDE escolhido pois o foco do aplicativo serão sistemas Android.
+
 ### 3.5 Acesso à localização
 o aplicativo deve ter acesso à localização do usuário para poder utilizar o GPS.
+
 ### 3.6 Utilização de inteligência artificial
 A I.A é utilizada para executar comandos de voz dentro do aplicativo acessando funções sem que o motorista precise tirar as mãos do volante.
+
 ### 3.7 API de veículos
 A API serve para automatizar a escolha do modelo de veiculo utilizado pelo usuário, assim facilitando os cálculos de consumo de combustível.
+
 ### 3.8 Compatibilidade Android 7 ou superior
 O aplicativo só funciona em sistemas Android 7 ou superior.
+
 ### 3.9 Duas versões do aplicativo
 O aplicativo contém uma versão standard e uma paga com benefícios e funções adicionais.
 
 # 4. Análise de UCP
 [EXERCÍCIO  - Estimativa de Valor do Projeto Com Use Case Points (1) (1).xlsx](https://github.com/arrosdose/ABEXII/files/13678879/EXERCICIO.-.Estimativa.de.Valor.do.Projeto.Com.Use.Case.Points.1.1.xlsx)
-
-
 # 5. Diagrama de casos de uso
 ![image](https://github.com/arrosdose/ABEXII/assets/142118183/cbae3872-9d3a-4a0d-a6b1-bc06964cdf60)
 ![image](https://github.com/arrosdose/ABEXII/assets/142118183/7aaec864-fb44-4fc1-a526-feac3a539435)
-
 # 6. Diagrama BPMN
 ![image](https://github.com/arrosdose/ABEXII/assets/142118183/dcf4974e-18d7-418e-8d93-7ca416e8563d)
 # 7. Modelo conceitual
 ![image](https://github.com/arrosdose/ABEXII/assets/147007827/f649fc34-b29f-475c-8a94-4696e72abbd8)
-
 # 8. Mockup do Aplicativo:
 ![image](https://github.com/arrosdose/ABEXII/assets/148504064/412bb1e9-d72d-482c-a16e-6bea80deb0ef)
 # 9. Wireframe do Aplicativo:
