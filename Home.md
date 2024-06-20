@@ -87,6 +87,9 @@ Armazena o histórico das regiões que o motorista mais teve lucro em um determi
 ### 2.5 Talkchat de IA  por voz
 É uma implementação que visa uma IA que compreende voz, para o cliente utilizar as funções do aplicativo sem precisar usar as mãos e fazer pausas durante o trajeto.
 
+### 2.6 Sistema de rodízio
+Funcionalidade que permite o rodízio correto dos pneus caso o motorista decida utilizar essa opcão.
+
 # 3. Requisitos não funcionais
 Aqui serão listados em texto todos os requisitos não funcionais.
 
