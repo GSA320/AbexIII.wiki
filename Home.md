@@ -15,7 +15,7 @@
 # ESCOLA POLITÉCNICA
 
 
-# Titulo: "Projeto Copiloto"
+# Titulo: "Projeto Peregrino"
 # Equipe (engenheiro e desenvolvedores):	
 Murylo Augusto Teixeira, Diogo Felipe Alves Brugnerotto, Gustavo S. Alves, Marco Stanick, Erik Knoblauch Rickwardt.
 
@@ -25,7 +25,7 @@ Chapecó/SC - 14.04.2024
 
 <footer>
 <p>Introdução
-Projeto de software para a disciplina de ABEX III
+Projeto de software para a disciplina de ABEX III e ABEX IV
 </p>
 </footer>
 
