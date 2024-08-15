@@ -53,11 +53,11 @@ Nota: Os requerimentos de hardware podem mudar conforme o desenvolvimento do pro
 
 # 1.4 Definições e siglas (quaisquer siglas utilizadas no domínio, do vocabulário do usuário)
 CARTEIRA:
- - A carteira do usuário do motorista é todo o extrato financeiro final em base de todas as 
+ - A carteira do usuário do motorista é todo o extrato financeiro final resultado de todas configurações pré definidas e procedimentos executados pelo usuário.
 
 # 1.5 Perspectiva do produto
 ### 1.5.1 Modos de operação (Meios de acesso ao sistema/Arquitetura do sistema)
-Front-end Móvel: O aplicativo estará exclusivamente disponível para dispositivos móveis, uma vez que, no contexto de um veículo, o smartphone representa uma opção mais viavel, já que o motorista vai poder usar como sobresição ou já vai estar usando outro aplicativo.
+Front-end Móvel: O aplicativo estará exclusivamente disponível para dispositivos móveis, uma vez que, no contexto de um veículo, o smartphone representa uma opção mais viável, já que o motorista vai poder usar como sobreposição ou já vai estar usando outro aplicativo.
 
 O design da interface deve ser intuitivo e de fácil utilização, uma vez que a essência do projeto reside em simplificar a rotina do usuário.
 Isto se torna mais fundamental devido a analise de criticas realizadas pelo SR. Marco Stanick, como explanado nas analises e feedback coletado, quando o usuário não consegue encontrar uma função nas telas iniciais ou precisa procurar pela mesma, acaba perdendo o interesse na aplicação.
@@ -79,12 +79,12 @@ Cria um relatório específico que o cliente requisita (relatório de dado de ro
 ### 2.4 Opção de Áreas
 
 #### 2.4.1 Área de perigo
-É uma função que visa mostrar possíveis rotas alternativas, para a segurança tanto do motorista quanto do passageiro.
+É uma função que visa mostrar possíveis rotas alternativas, para a segurança tanto do motorista quanto do passageiro (Possivelmente será alocado como servidor onde diversos usuários podem adicionar marcadores e demais flags em um mapa coletivo).
 
 #### 2.4.2 Área de lucro
 Armazena o histórico das regiões que o motorista mais teve lucro em um determinado período.
 
-### 2.5 Talkchat de IA  por voz
+### 2.5 Talkchat de IA  por voz (REQUER VALIDAÇÂO DE MVP)
 É uma implementação que visa uma IA que compreende voz, para o cliente utilizar as funções do aplicativo sem precisar usar as mãos e fazer pausas durante o trajeto.
 
 ### 2.6 Sistema de rodízio
@@ -123,8 +123,7 @@ O aplicativo contém uma versão standard e uma paga com benefícios e funções
 # 4. Análise de UCP
 [EXERCÍCIO  - Estimativa de Valor do Projeto Com Use Case Points (1) (1).xlsx](https://github.com/arrosdose/ABEXII/files/13678879/EXERCICIO.-.Estimativa.de.Valor.do.Projeto.Com.Use.Case.Points.1.1.xlsx)
 # 5. Diagrama de casos de uso
-![image](https://github.com/arrosdose/ABEXII/assets/142118183/cbae3872-9d3a-4a0d-a6b1-bc06964cdf60)
-![image](https://github.com/arrosdose/ABEXII/assets/142118183/7aaec864-fb44-4fc1-a526-feac3a539435)
+![Diagrama de Casos final (1)](https://github.com/user-attachments/assets/f11c308d-bc1a-4bca-9172-e27f075342e3)
 # 6. Diagrama BPMN
 ![image](https://github.com/arrosdose/ABEXII/assets/142118183/dcf4974e-18d7-418e-8d93-7ca416e8563d)
 # 7. Modelo conceitual
