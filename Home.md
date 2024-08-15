@@ -120,21 +120,21 @@ O aplicativo só funciona em sistemas Android 7 ou superior.
 ### 3.9 Duas versões do aplicativo
 O aplicativo contém uma versão standard e uma paga com benefícios e funções adicionais.
 
-# 4. Análise de UCP
+# 4. Artefatos
+
+# 4.1 Análise de UCP
 [EXERCÍCIO  - Estimativa de Valor do Projeto Com Use Case Points (1) (1).xlsx](https://github.com/arrosdose/ABEXII/files/13678879/EXERCICIO.-.Estimativa.de.Valor.do.Projeto.Com.Use.Case.Points.1.1.xlsx)
-# 5. Diagrama de classes
+# 4.2 Diagrama de classes
 ![Diagrama de Classes final (2)](https://github.com/user-attachments/assets/dfdb4544-8a84-450f-9766-913a65edf581)
-# 6. Diagrama de casos de uso
+### 4.2 Diagrama de casos de uso
 ![Diagrama de Casos final (1)](https://github.com/user-attachments/assets/f11c308d-bc1a-4bca-9172-e27f075342e3)
-# 7. Diagrama BPMN
+### 4.3 Diagrama BPMN
 ![BPM](https://github.com/user-attachments/assets/7b52436f-83bc-4a80-babb-b036abf96ffd)
-# 8. Diagrama de sequência
+### 4.4 Diagrama de sequência
 ![Diagrama de sequenciaIMG drawio](https://github.com/user-attachments/assets/1bc2d84b-fe71-4177-8c04-e67a97650463)
-# 9. Modelo conceitual
+### 4.5 Modelo conceitual
 ![image](https://github.com/arrosdose/ABEXII/assets/147007827/f649fc34-b29f-475c-8a94-4696e72abbd8)
-# 10. Mockup do Aplicativo:
+### 4.6 Mockup do Aplicativo:
 ![image](https://github.com/arrosdose/ABEXII/assets/148504064/412bb1e9-d72d-482c-a16e-6bea80deb0ef)
-# 11. Wireframe do Aplicativo:
+### 4.7 Wireframe do Aplicativo:
 ![image](https://github.com/arrosdose/ABEXII/assets/148504064/53a8841e-73df-4fc1-b8da-359051c1c4c1)
-
-
