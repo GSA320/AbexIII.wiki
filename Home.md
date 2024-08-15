@@ -84,7 +84,7 @@ Cria um relatório específico que o cliente requisita (relatório de dado de ro
 #### 2.4.2 Área de lucro
 Armazena o histórico das regiões que o motorista mais teve lucro em um determinado período.
 
-### 2.5 Talkchat de IA  por voz (REQUER VALIDAÇÂO DE MVP)
+### 2.5 Talkchat de IA  por voz (REQUER VALIDAÇÃO DE MVP)
 É uma implementação que visa uma IA que compreende voz, para o cliente utilizar as funções do aplicativo sem precisar usar as mãos e fazer pausas durante o trajeto.
 
 ### 2.6 Sistema de rodízio
@@ -96,7 +96,7 @@ Aqui serão listados em texto todos os requisitos não funcionais.
 ### 3.1 Desenvolvido em JAVA
 O aplicativo deve ser desenvolvido em Java pela eficiência e alta compatibilidade da linguagem.
 
-### 3.2 Programação OO (Orientada a objetos
+### 3.2 Programação OO (Orientada a objetos)
 A POO deve ser usada para o melhor compreendimento do código, pois o desenvolvedor precisa estruturar seu código de forma que cada elemento possua seus atributos e responsabilidades.
 
 ### 3.3 Banco de dados servidor postgreSQL
