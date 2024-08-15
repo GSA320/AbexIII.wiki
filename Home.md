@@ -122,9 +122,9 @@ O aplicativo contém uma versão standard e uma paga com benefícios e funções
 
 # 4. Artefatos
 
-# 4.1 Análise de UCP
+### 4.1 Análise de UCP
 [EXERCÍCIO  - Estimativa de Valor do Projeto Com Use Case Points (1) (1).xlsx](https://github.com/arrosdose/ABEXII/files/13678879/EXERCICIO.-.Estimativa.de.Valor.do.Projeto.Com.Use.Case.Points.1.1.xlsx)
-# 4.2 Diagrama de classes
+### 4.2 Diagrama de classes
 ![Diagrama de Classes final (2)](https://github.com/user-attachments/assets/dfdb4544-8a84-450f-9766-913a65edf581)
 ### 4.2 Diagrama de casos de uso
 ![Diagrama de Casos final (1)](https://github.com/user-attachments/assets/f11c308d-bc1a-4bca-9172-e27f075342e3)
