@@ -31,8 +31,8 @@ Projeto de software para a disciplina de ABEX III e ABEX IV
 
 # 1. Introdução
 
-## 1.1 Resumo do Projeto: 
-### 1.1.1 Descrição textual
+### 1.1 Resumo do Projeto: 
+#### 1.1.1 Descrição textual
 O Projeto Peregrino é uma aplicativo para celulares que tem como objetivo auxiliar motoristas de aplicativo, com funções para ajudar o motorista em sua rotina.
 ### 1.1.2 Características gerais do projeto "Peregrino"
 O projeto Peregrino visa reunir várias funções, relatórios e ferramentas para os motoristas de aplicativos, visando facilitação no cotidiano do profissional.
