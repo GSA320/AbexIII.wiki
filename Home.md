@@ -135,4 +135,4 @@ O aplicativo contém uma versão standard e uma paga com benefícios e funções
 ### 4.5 Mockup do Aplicativo:
 ![Index](https://github.com/user-attachments/assets/8906e286-4418-49bd-89a7-536fc6bca755)
 ### 4.6 Wireframe do Aplicativo:
-![Index](https://github.com/user-attachments/assets/86c1ebd7-7b24-44d1-b1c5-c4d51bb1ecec)
+![Index (1)](https://github.com/user-attachments/assets/16eac020-954c-4d2e-a9b5-711bb3717957)
