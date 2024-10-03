@@ -133,8 +133,8 @@ O aplicativo contém uma versão standard e uma paga com benefícios e funções
 ### 4.4 Diagrama de sequência
 ![Diagrama de sequenciaIMG drawio](https://github.com/user-attachments/assets/1bc2d84b-fe71-4177-8c04-e67a97650463)
 ### 4.5 Modelo conceitual
-![image](https://github.com/arrosdose/ABEXII/assets/147007827/f649fc34-b29f-475c-8a94-4696e72abbd8)
+![image](https://github.com/user-attachments/ABEXII/assets/147007827/f649fc34-b29f-475c-8a94-4696e72abbd8)
 ### 4.6 Mockup do Aplicativo:
-![image](https://github.com/arrosdose/ABEXII/assets/148504064/412bb1e9-d72d-482c-a16e-6bea80deb0ef)
+![image](https://github.com/user-attachments/ABEXII/assets/148504064/412bb1e9-d72d-482c-a16e-6bea80deb0ef)
 ### 4.7 Wireframe do Aplicativo:
-![image](https://github.com/arrosdose/ABEXII/assets/148504064/53a8841e-73df-4fc1-b8da-359051c1c4c1)
+![image](https://github.com/user-attachments/ABEXII/assets/148504064/53a8841e-73df-4fc1-b8da-359051c1c4c1)
