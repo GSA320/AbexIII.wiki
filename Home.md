@@ -132,9 +132,7 @@ O aplicativo contém uma versão standard e uma paga com benefícios e funções
 ![BPM](https://github.com/user-attachments/assets/7b52436f-83bc-4a80-babb-b036abf96ffd)
 ### 4.4 Diagrama de sequência
 ![Diagrama de sequenciaIMG drawio](https://github.com/user-attachments/assets/1bc2d84b-fe71-4177-8c04-e67a97650463)
-### 4.5 Modelo conceitual
-![image](https://github.com/user-attachments/ABEXII/assets/147007827/f649fc34-b29f-475c-8a94-4696e72abbd8)
-### 4.6 Mockup do Aplicativo:
-![image](https://github.com/user-attachments/ABEXII/assets/148504064/412bb1e9-d72d-482c-a16e-6bea80deb0ef)
-### 4.7 Wireframe do Aplicativo:
-![image](https://github.com/user-attachments/ABEXII/assets/148504064/53a8841e-73df-4fc1-b8da-359051c1c4c1)
+### 4.5 Mockup do Aplicativo:
+![Index](https://github.com/user-attachments/assets/8906e286-4418-49bd-89a7-536fc6bca755)
+### 4.6 Wireframe do Aplicativo:
+![Index](https://github.com/user-attachments/assets/86c1ebd7-7b24-44d1-b1c5-c4d51bb1ecec)
