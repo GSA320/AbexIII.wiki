@@ -136,3 +136,5 @@ O aplicativo contém uma versão standard e uma paga com benefícios e funções
 ![Index](https://github.com/user-attachments/assets/8906e286-4418-49bd-89a7-536fc6bca755)
 ### 4.6 Wireframe do Aplicativo:
 ![Index (1)](https://github.com/user-attachments/assets/16eac020-954c-4d2e-a9b5-711bb3717957)
+### 4.7 Diagrama ER:
+![Diagrama ER per2908](https://github.com/user-attachments/assets/d11983f3-6bbe-4ebc-a683-656be61bee6e)
